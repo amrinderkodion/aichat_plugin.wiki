@@ -36,7 +36,7 @@ I will also try to add some releases that can be used without building.
         <button onclick="sendMessage()">Send</button>
     </div>
 
-    <ai-chat-widget id="bridge" api-key="AIzaSyDjRJ8kwsH2xpG1ek0OwPYciO0HYKMYmVA" use-markdown="true"></ai-chat-widget>
+    <ai-chat-widget id="bridge" api-key="add-gemini-key here" use-markdown="true"></ai-chat-widget>
 
     <script>
         const bridge = document.getElementById('bridge');
